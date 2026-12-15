@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc
+Logistic regression,0.558067,0.030933
+Logistic regression with SMOTE,0.553436,0.036366
+Random forest,0.801399,0.162676
