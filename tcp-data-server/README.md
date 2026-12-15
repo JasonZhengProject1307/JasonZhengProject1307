@@ -1,5 +1,13 @@
 # Serving structured data and charts over TCP
 
+## Run a local round trip
+
+[Python preview](preview.py) · Run `python tcp-data-server/preview.py` from the repository root.
+
+This standalone example starts a loopback server on an available port, sends INFO and CHART requests, checks all 84,181 image bytes and shuts down. Each response starts with a status byte and four bytes for the length in network order. This lets the client detect incomplete reads even when the PNG contains newline bytes. The preview reuses the saved output below and needs no external data service.
+
+## Original coursework
+
 A public data request travels from a socat listener to a Bash handler. The handler retrieves and parses HTML or CSV. The client can receive structured JSON or a chart of New South Wales population trends rendered by Python.
 
 ## Keeping a PNG intact

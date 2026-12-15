@@ -1,5 +1,17 @@
 # Which model identifies rare credit risk best?
 
+## Reproducible demo · synthetic data
+
+[Training code](experiment.py) · [Console output](results.txt)
+
+With 100 reviews available, which ranking catches the most positives? This separate experiment creates 12,000 artificial records and holds out 3,000 before fitting. The test split contains 60 positives. Weighted logistic regression beats ordinary logistic regression on ROC-AUC (0.921 vs 0.910), yet catches only 25 positives against 36 at this budget. Random forest catches 56. Average precision (AP) summarises the precision-recall curve across thresholds.
+
+![Precision and recall at a fixed review budget](benchmark.svg)
+
+These figures belong only to the synthetic example. The research results below come from a different dataset.
+
+## Original study
+
 I joined application and credit histories and used delinquency records to label 667 of 36,457 applicants as high risk. A classifier that always predicted the majority class would have achieved 98.17% accuracy while missing every high-risk case.
 
 ## Held-out results

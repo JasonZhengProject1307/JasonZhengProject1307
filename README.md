@@ -3,6 +3,34 @@ Software engineering and data analytics · Sydney, Australia
 
 I study Computational Data Science in the Bachelor of Advanced Computing at the University of Sydney. I build data services and mobile applications, and I study how model evaluation changes when the outcomes we care about are rare.
 
+### Explore the code
+
+Three standalone demos built with AI assistance for this portfolio. They use synthetic data or a saved chart and are separate from the original submissions.
+
+| Python demo | What to look for |
+|---|---|
+| [Train three classifiers](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/credit-risk/experiment.py) | Why a higher ROC-AUC can mean fewer hits in 100 reviews. [View chart](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/credit-risk/benchmark.svg) |
+| [Compare walking routes](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/safewalk/routes.py) | How a 90 m detour becomes preferable after dark on a fictional map. |
+| [Transfer a PNG over TCP](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/tcp-data-server/preview.py) | How a client distinguishes a complete image from a truncated response. |
+
+<details>
+<summary>Run locally with Python 3.12</summary>
+
+```bash
+git clone https://github.com/JasonZhengProject1307/JasonZhengProject1307.git
+cd JasonZhengProject1307
+python safewalk/routes.py --hour 12
+python safewalk/routes.py --hour 21
+python tcp-data-server/preview.py
+python -m pip install -r requirements.txt
+python credit-risk/experiment.py
+python -m unittest -v test_demos
+```
+
+The route and TCP demos use only the standard library. [Read the tests](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/test_demos.py).
+
+</details>
+
 ### Selected work
 
 | Project | What I worked on |

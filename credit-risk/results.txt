@@ -1,0 +1,5 @@
+Synthetic holdout: 60 positives / 3000 rows
+Model                ROC-AUC     AP    Hits@100   Precision   Recall
+Logistic             0.910    0.568      36        36.0%      60.0%
+Weighted logistic    0.921    0.184      25        25.0%      41.7%
+Random forest        0.990    0.837      56        56.0%      93.3%
