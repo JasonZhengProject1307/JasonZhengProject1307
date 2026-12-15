@@ -1,0 +1,4 @@
+-r ../requirements.txt
+imbalanced-learn==0.14.2
+sklearn-compat==0.1.7
+xgboost-cpu==3.4.1

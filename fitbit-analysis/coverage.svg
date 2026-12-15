@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" role="img">
+<title>Daily and minute records   /   956 participant-days</title>
+<rect width="100%" height="100%" rx="12" fill="#f1f5f9"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#132c42">
+<text x="22" y="32" font-weight="bold">Daily and minute records   /   956 participant-days</text>
+<text x="22" y="66">Agree</text>
+<rect x="248" y="52" width="303.51" height="16" rx="3" fill="#08796c"/>
+<text x="732" y="66" text-anchor="end">744</text>
+<text x="22" y="106">Mismatch</text>
+<rect x="248" y="92" width="58.34" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="106" text-anchor="end">143</text>
+<text x="22" y="146">No minute rows</text>
+<rect x="248" y="132" width="15.09" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="146" text-anchor="end">37</text>
+<text x="22" y="186">Partial/invalid minute day</text>
+<rect x="248" y="172" width="12.65" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="186" text-anchor="end">31</text>
+<text x="22" y="226">No valid daily total</text>
+<rect x="248" y="212" width="0.41" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="226" text-anchor="end">1</text>
+</g></svg>

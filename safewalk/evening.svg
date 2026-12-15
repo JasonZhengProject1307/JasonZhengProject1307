@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img">
+<title>Street score   /   example venue closes at 23:00   /   scale 0–1</title>
+<rect width="100%" height="100%" rx="12" fill="#f1f5f9"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#132c42">
+<text x="22" y="32" font-weight="bold">Street score   /   example venue closes at 23:00   /   scale 0–1</text>
+<text x="22" y="66">19:00</text>
+<rect x="248" y="52" width="314.73" height="16" rx="3" fill="#08796c"/>
+<text x="732" y="66" text-anchor="end">0.807</text>
+<text x="22" y="106">20:00</text>
+<rect x="248" y="92" width="313.95" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="106" text-anchor="end">0.805</text>
+<text x="22" y="146">21:00</text>
+<rect x="248" y="132" width="312.78" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="146" text-anchor="end">0.802</text>
+<text x="22" y="186">22:00</text>
+<rect x="248" y="172" width="312.39" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="186" text-anchor="end">0.801</text>
+<text x="22" y="226">23:00</text>
+<rect x="248" y="212" width="203.58" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="226" text-anchor="end">0.522</text>
+<text x="22" y="266">00:00</text>
+<rect x="248" y="252" width="198.12" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="266" text-anchor="end">0.508</text>
+<text x="22" y="306">01:00</text>
+<rect x="248" y="292" width="194.22" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="306" text-anchor="end">0.498</text>
+<text x="22" y="346">02:00</text>
+<rect x="248" y="332" width="190.32" height="16" rx="3" fill="#38659c"/>
+<text x="732" y="346" text-anchor="end">0.488</text>
+</g></svg>

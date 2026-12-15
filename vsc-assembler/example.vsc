@@ -1,0 +1,4 @@
+LOAD,1,7
+ADD,1,8
+PRINT,1,0
+QUIT,0,0

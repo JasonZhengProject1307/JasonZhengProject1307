@@ -1,47 +1,36 @@
 # Ruiqing Zheng
-Software engineering and data analytics · Sydney, Australia
 
-I study Computational Data Science in the Bachelor of Advanced Computing at the University of Sydney. I build data services and mobile applications, and I study how model evaluation changes when the outcomes we care about are rare.
+Computational Data Science at the University of Sydney · Sydney, Australia
 
-### Explore the code
+I work on software and data analysis. I am interested in how data quality affects the decisions people make with a model, a map or a dashboard.
 
-Three standalone demos built with AI assistance for this portfolio. They use synthetic data or a saved chart and are separate from the original submissions.
+## Selected projects
 
-| Python demo | What to look for |
-|---|---|
-| [Train three classifiers](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/credit-risk/experiment.py) | Why a higher ROC-AUC can mean fewer hits in 100 reviews. [View chart](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/credit-risk/benchmark.svg) |
-| [Compare walking routes](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/safewalk/routes.py) | How a 90 m detour becomes preferable after dark on a fictional map. |
-| [Transfer a PNG over TCP](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/tcp-data-server/preview.py) | How a client distinguishes a complete image from a truncated response. |
+| Project | Finding | Code |
+|---|---|---|
+| [Credit risk](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/credit-risk) | Among 36,457 applications, only 1.69% met the risk definition. Random forest achieved 0.801 ROC-AUC and 0.163 average precision. | [Train four models](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/credit-risk/train.py) |
+| [SafeWalk](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/safewalk) | Our team combined 13 spatial layers into time-dependent street scores and received the Best Creative Award. | [Score a street](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/safewalk/score.py) |
+| [Fitbit](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/fitbit-analysis) | Across 33 participants, 143 days had complete minute data that disagreed with the daily totals. | [Reconcile records](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/fitbit-analysis/activity.py) |
 
-<details>
-<summary>Run locally with Python 3.12</summary>
+## Systems and integration
+
+- [TCP data server](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/tcp-data-server) · Extract a population series with Bash and awk, then check binary transport over a local socket.
+- [VSC assembler](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/vsc-assembler) · Encode instructions and preserve the previous binary if validation fails.
+- [Kidney transplant capstone](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/kidney-transplant) · Reconstructed check for mismatches between model outputs and a display.
+
+## Try the projects
+
+Python 3.12, Bash and awk. The following examples run without external datasets.
 
 ```bash
 git clone https://github.com/JasonZhengProject1307/JasonZhengProject1307.git
 cd JasonZhengProject1307
-python safewalk/routes.py --hour 12
-python safewalk/routes.py --hour 21
+python safewalk/night.py
+python credit-risk/compare.py
 python tcp-data-server/preview.py
-python -m pip install -r requirements.txt
-python credit-risk/experiment.py
-python -m unittest -v test_demos
+python -m unittest -v test_portfolio
 ```
 
-The route and TCP demos use only the standard library. [Read the tests](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/test_demos.py).
+[Additional tests](https://github.com/JasonZhengProject1307/JasonZhengProject1307/blob/main/test_demos.py) run with `python -m pip install -r requirements.txt` followed by `python -m unittest discover`. Run `python charts.py` to regenerate the three project charts. Data-dependent analyses have separate instructions in their folders.
 
-</details>
-
-### Selected work
-
-| Project | What I worked on |
-|---|---|
-| [Credit risk](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/credit-risk) | Compared classifiers on 36,457 applications. Sole-author paper accepted at DFES 2026. |
-| [SafeWalk](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/safewalk) | Combined 13 geospatial layers into time-dependent street scores. Our team received the Best Creative Award. |
-| [TCP data server](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/tcp-data-server) | Served structured data and charts using Bash, socat and Python. |
-| [Kidney transplant prediction](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/kidney-transplant) | Integrated three models into an R Shiny interface and tested the consistency of displayed predictions. |
-
-### More projects
-
-[Wearable activity data](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/fitbit-analysis) · [VSC assembler](https://github.com/JasonZhengProject1307/JasonZhengProject1307/tree/main/vsc-assembler)
-
-I also spent two years providing weekly IT support at the Australian Nursing Home Foundation and worked in audit at KPMG Huazhen in Beijing.
+The portfolio includes adapted project code, team contributions and separately labelled demonstrations. I used AI assistance to prepare the public extracts, examples, tests and documentation. Personal records, course materials and private datasets stay out of the repository.

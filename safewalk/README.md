@@ -1,23 +1,15 @@
-# SafeWalk · Route planning across time
+# SafeWalk · how street conditions change at night
 
-## Runnable example · fictional streets
+[Scoring module](score.py) · [Run an example](night.py) · [Hourly values](night.csv)
 
-[Read the routing code](routes.py). This standalone example uses invented weights and four streets. It illustrates a trade-off without reproducing the team's scoring model. Dijkstra's algorithm minimises distance multiplied by a penalty for low environmental scores.
+Our COMP5216 team built a React Native and Expo route planner and received the Best Creative Award. My contribution included lighting and address data, venue closing hours, campus help points and the survey-weighted scoring update. The team integrated 13 spatial layers. This extract covers the shared scoring work. The full app, mapping credentials and raw layers stay outside the repository.
 
-| Hour | Preference | Intermediate stop | Distance |
-|---|---:|---|---:|
-| 12 | 2 | Market | 450 m |
-| 21 | 2 | Square | 540 m |
-| 21 | 0 | Market | 450 m |
+![Eight scores before and after a venue closes](evening.svg)
 
-Run `python safewalk/routes.py --hour 21 --preference 0` from the repository root to remove the penalty. At night the market loses most of its activity, so with preference 2 the algorithm accepts a 90 m detour.
+## What changes at 23:00?
 
-## Original project
+Run `python night.py` in this directory with Python 3.12. The original scoring functions process a fictional 120 m street. When a venue closes, the example moves the nearest available refuge from 45 m to 450 m. With less activity, the composite falls from 0.801 to 0.522. Lighting, surveillance and enclosure stay fixed.
 
-A street surrounded by shops can be lively at lunchtime and quiet after closing. Our team explored how a mobile route planner could represent that change.
+The five weights reflect reported reasons for feeling unsafe in the YourGround NSW survey. The composite describes perceived conditions and gives no guarantee about safety or crime risk.
 
-## My contribution
-I wrote approximately 1,200 lines of Python to combine 13 spatial layers into five indicators covering lighting, street activity, natural surveillance, access to refuge and enclosure. I worked with teammates to display time-dependent scores in a React Native and Expo app.
-
-## Interpretation
-The score describes environmental conditions along a route. It cannot establish that a particular walk is safe. Our team received the Best Creative Award.
+[Separate routing demo](routes.py) uses a simplified fictional network and its own weights. It illustrates path selection independently of the team module.

@@ -1,0 +1,10 @@
+**/data/
+**/__pycache__/
+*.pyc
+*.bin
+*.RData
+.Rhistory
+.env*
+.venv/
+.ipynb_checkpoints/
+fitbit-analysis/*.png

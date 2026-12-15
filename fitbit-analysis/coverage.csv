@@ -1,0 +1,6 @@
+status,days
+Agree,744
+Mismatch,143
+No minute rows,37
+Partial/invalid minute day,31
+No valid daily total,1
